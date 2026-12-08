@@ -1,0 +1,122 @@
+=== ls -la ~ ===
+total 416
+drwxr-x---+  71 anshverma  staff   2272  8 Dec 15:35 .
+drwxr-xr-x    5 root       admin    160 15 Nov 19:07 ..
+drwxr-xr-x@  13 anshverma  staff    416 14 Aug 23:20 .android
+drwxr-xr-x@   5 anshverma  staff    160  2 Mar  2026 .antigravity
+drwxr-xr-x    4 anshverma  staff    128 13 Aug 18:50 .cache
+-r--------    1 anshverma  staff      7  8 Jul 13:30 .CFUserTextEncoding
+drwxr-xr-x    7 anshverma  staff    224 12 Mar  2026 .claude
+-rw-------    1 anshverma  staff   1023 12 Apr  2026 .claude.json
+drwx------@   3 anshverma  staff     96 17 Feb  2026 .config
+drwxr-xr-x@   9 anshverma  staff    288 22 Feb  2026 .cursor
+-rw-r--r--@   1 anshverma  staff  18436  2 Dec 19:16 .DS_Store
+-rw-------@   1 anshverma  staff     16 13 Aug 18:50 .emulator_console_auth_token
+drwxr-xr-x@   4 anshverma  staff    128  2 Mar  2026 .gemini
+-rw-r--r--    1 anshverma  staff     84 14 Nov 14:34 .gitconfig
+drwxr-xr-x@   9 anshverma  staff    288 13 Aug 18:54 .gradle
+drwxr-xr-x    5 anshverma  staff    160 25 Jul  2024 .idlerc
+drwxr-xr-x@   5 anshverma  staff    160 10 Feb  2026 .local
+drwxr-xr-x@   3 anshverma  staff     96 25 Jan  2026 .matplotlib
+-rw-------    1 anshverma  staff   1633 20 Nov  2025 .mysql_history
+-rw-------@   1 anshverma  staff      5 30 Nov 14:39 .node_repl_history
+drwxr-xr-x@   6 anshverma  staff    192 12 Mar  2026 .npm
+drwxr-xr-x   33 anshverma  staff   1056 12 Mar  2026 .nvm
+-rw-------@   1 anshverma  staff    166  9 Sep 10:33 .python_history
+drwx------@   2 anshverma  staff     64 29 Nov 17:54 .ssh
+drwx------+  10 anshverma  staff    320 29 Nov 15:11 .Trash
+drwxr-xr-x@   5 anshverma  staff    160 11 Apr  2024 .vscode
+drwxr-xr-x@   3 anshverma  staff     96 13 Aug 17:58 .vscode-shared
+-rw-r--r--    1 anshverma  staff  49231  8 Dec 15:29 .zcompdump
+-rw-r--r--    1 anshverma  staff    213 15 Jun 15:09 .zprofile
+-rw-r--r--    1 anshverma  staff     38 12 Mar  2026 .zschrc
+-rw-------@   1 anshverma  staff  48937  8 Dec 15:23 .zsh_history
+drwx------    8 anshverma  staff    256  8 Dec 15:29 .zsh_sessions
+-rw-r--r--@   1 anshverma  staff    626 12 Mar  2026 .zshrc
+-rw-------    1 anshverma  staff    591 12 Mar  2026 .zshrc.save
+drwxr-xr-x    2 anshverma  staff     64  8 Dec 15:29 API
+drwx------@   7 anshverma  staff    224 14 Mar  2026 Applications
+drwxr-xr-x   15 anshverma  staff    480 25 Apr  2026 ashborn-timer
+drwxr-xr-x    3 anshverma  staff     96 13 Aug 17:58 c-projects
+drwxr-xr-x    4 anshverma  staff    128 30 Oct 18:30 CompilerPractical
+drwxr-xr-x@   4 anshverma  staff    128 30 Oct 19:07 cse103_backups
+drwxr-xr-x    5 anshverma  staff    160 14 Nov 14:35 cse103_lab
+drwx------@  13 anshverma  staff    416  8 Dec 15:54 Desktop
+drwxr-xr-x    2 anshverma  staff     64  8 Dec 15:29 DeveloperPortfolio_Backups
+drwxr-xr-x   10 anshverma  staff    320  8 Dec 15:54 Devploperportfolio
+drwx------@  46 anshverma  staff   1472 18 Nov 09:50 Documents
+drwx------@ 116 anshverma  staff   3712  8 Dec 15:37 Downloads
+-rw-r--r--@   1 anshverma  staff    188 10 Nov  2025 expenses.txt
+drwxr-xr-x   15 anshverma  staff    480 17 Apr  2026 focus-app
+drwxr-xr-x    3 anshverma  staff     96  9 Nov  2025 Hello world
+drwxr-xr-x@   4 anshverma  staff    128 25 Apr  2024 IdeaProjects
+drwx------@ 107 anshverma  staff   3424 13 Aug 18:19 Library
+drwxr-xr-x    2 anshverma  staff     64  4 Dec 14:10 Linux
+-rw-r--r--@   1 anshverma  staff   2760 10 Nov  2025 main.py
+drwx------    8 anshverma  staff    256 25 May  2024 Movies
+drwx------+   6 anshverma  staff    192 19 Apr  2024 Music
+drwxr-xr-x@  12 anshverma  staff    384 12 Mar  2026 my-react-app
+drwxr-xr-x   27 anshverma  staff    864 15 Apr  2026 node_modules
+lrwxr-xr-x    1 anshverma  staff     55 22 Feb  2026 OneDrive -> /Users/anshverma/Library/CloudStorage/OneDrive-Personal
+-rw-r--r--    1 anshverma  staff  12688 15 Apr  2026 package-lock.json
+-rw-r--r--    1 anshverma  staff    200 15 Apr  2026 package.json
+drwx------+  10 anshverma  staff    320 28 Dec  2025 Pictures
+drwxr-xr-x    2 anshverma  staff     64  8 Dec 15:29 Portfolio
+drwxr-xr-x@   3 anshverma  staff     96 18 Nov 15:18 Postman
+-rw-------    1 anshverma  staff     85 25 Oct 13:50 program.c.save
+drwxr-xr-x@   6 anshverma  staff    192 29 Nov 16:05 project26html
+drwxr-xr-x+   4 anshverma  staff    128 10 Apr  2024 Public
+drwxr-xr-x@   3 anshverma  staff     96 14 Mar  2026 PyCharmMiscProject
+drwxr-xr-x@   6 anshverma  staff    192 30 Nov 09:36 Python programming
+drwxr-xr-x    2 anshverma  staff     64  8 Dec 15:29 Screenshots
+drwxr-xr-x    2 anshverma  staff     64  8 Dec 15:29 ShellScripts
+-rw-r--r--@   1 anshverma  staff   9690 28 Nov 20:33 Yunfeng Peaks — Tourism Homepage.html
+=== ps aux | head -10 ===
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+anshverma        19461  15.3  2.9 562787280 246464   ??  Ss    3:47PM   1:17.93 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+_windowserver      417   8.1  0.8 490367360  65296   ??  Ss   10:06AM  48:15.97 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+anshverma          670   3.5  0.3 488883280  26912   ??  S    10:06AM   3:49.13 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+anshverma        18406   3.4  0.0 488791520   3888 s001  S     3:29PM   0:00.45 -zsh
+anshverma        18402   3.3  0.7 489428304  58064   ??  S     3:29PM   0:08.43 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+anshverma         1188   2.0  0.3 496007696  27920   ??  S    10:09AM   4:51.73 /System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App --bundlepath /Users/anshverma/Applications/YouTube.app --sandboxextension eb88b873261e16c592060d6fc3f4633924f3c28954f28fdafbdeeada9140b224;00;00000000;00000000;00000000;000000000000001a;com.apple.app-sandbox.read;01;01000011;00000000043d4ce1;00;/users/anshverma/applications/youtube.app --bundleidentifier com.apple.Safari.WebApp.3CB32D8F-59D0-4C73-AB4C-6ED406B11E6D --
+root               385   1.3  0.2 488874432  15792   ??  Ss   10:06AM   0:00.58 /usr/libexec/xprotectd
+anshverma        18140   1.1  0.8 539988368  65456   ??  S     3:16PM   0:47.20 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.108/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --metrics-client-id=e8576584-ab0c-4f04-be55-0ba187138ec8 --gpu-preferences=WAAAAAAAAACgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,11103398910920798798,11368416369587537509,262144 --field-trial-handle=1718379636,r,2256669847426349063,14143700261977876152,262144 --enable-features=ParallelDownloading --variations-seed-version=20261207-170048.597000-production --pseudonymization-salt-handle=1935764596,r,6949344900694752911,1665496173748037177,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=24
+anshverma         1198   0.8  0.3 494551888  24608   ??  Ss   10:09AM  13:10.70 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+=== df -h ===
+Filesystem                                                     Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                                                460Gi    13Gi   275Gi     5%    487k  2.9G    0%   /
+devfs                                                         202Ki   202Ki     0Bi   100%     700     0  100%   /dev
+/dev/disk3s6                                                  460Gi   2.0Gi   275Gi     1%       2  2.9G    0%   /System/Volumes/VM
+/dev/disk3s2                                                  460Gi   9.1Gi   275Gi     4%    1.1k  2.9G    0%   /System/Volumes/Preboot
+/dev/disk3s4                                                  460Gi    77Mi   275Gi     1%      66  2.9G    0%   /System/Volumes/Update
+/dev/disk2s2                                                  500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk2s1                                                  500Mi   6.0Mi   481Mi     2%      31  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk2s3                                                  500Mi   2.0Mi   481Mi     1%     106  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                                                  460Gi   160Gi   275Gi    37%    1.4M  2.9G    0%   /System/Volumes/Data
+map auto_home                                                   0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s3                                                  460Gi   1.4Gi   275Gi     1%      69  2.9G    0%   /Volumes/Recovery
+/Users/anshverma/Documents/Downloads/Visual Studio Code.app   460Gi   160Gi   275Gi    37%    1.4M  2.9G    0%   /private/var/folders/hs/g8592xkn6dv851kymc05q5sc0000gn/T/AppTranslocation/4D7F99FC-9501-4374-ABB9-31F2B0B9ACCB
+=== free -h / vm_stat ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     8426.
+Pages active:                                 135369.
+Pages inactive:                               133272.
+Pages speculative:                              1388.
+Pages throttled:                                   0.
+Pages wired down:                              91855.
+Pages purgeable:                                9460.
+"Translation faults":                      313493584.
+Pages copy-on-write:                         1793643.
+Pages zero filled:                         134383538.
+Pages reactivated:                         106536493.
+Pages purged:                                6911139.
+File-backed pages:                             95503.
+Anonymous pages:                              174526.
+Pages stored in compressor:                   242135.
+Pages occupied by compressor:                 117302.
+Decompressions:                            174115866.
+Compressions:                              187109676.
+Pageins:                                     8806655.
+Pageouts:                                      36648.
+Swapins:                                     1974496.
+Swapouts:                                    2208757.
