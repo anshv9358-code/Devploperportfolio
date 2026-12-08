@@ -1,0 +1,13 @@
+==================================================
+Name: Ansh Verma | Roll No: 2601010051 | Date: /12/2026
+==================================================
+CPU Model: Apple M2
+CPU Cores: 8
+Total Memory: 8.00 GB | Used Memory: 5.65 GB
+Top 3 Processes by CPU Usage:
+  PID COMM              %CPU
+19670 /System/Library/  41.6
+19671 /System/Library/  16.9
+19461 /System/Library/  10.3
+==================================================
+Report generated successfully.
